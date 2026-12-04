@@ -5,6 +5,10 @@ on:
     branches: [main]
   pull_request:
 
+# The built-in token only needs to read the repo.
+permissions:
+  contents: read
+
 jobs:
   pipeline:
     name: loader + dbt on Postgres
