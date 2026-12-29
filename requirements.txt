@@ -1,5 +1,5 @@
 # Loader (also installed into the Airflow image, pinned by Airflow's constraints there)
-pandas>=2.2
-pyarrow>=16
-requests>=2.32
-psycopg[binary]>=3.2
+pandas>=3.1.2
+pyarrow>=27.0.0
+requests>=2.34.2
+psycopg[binary]>=3.3.11
