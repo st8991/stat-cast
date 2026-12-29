@@ -8,3 +8,11 @@
 - Pull requests get their own Neon branch, `preview/pr-<number>`, from `.github/workflows/neon-preview.yml`. Test schema or data changes there, not on `production`.
 - Cloud sessions have no raw Postgres TCP egress to Neon. Use the Neon API, the Neon MCP connector, or `@neondatabase/serverless` over HTTPS (with `NODE_USE_ENV_PROXY=1`).
 - The deployed web app reads Neon through Cloudflare Hyperdrive (`web/wrangler.jsonc`), with `node-postgres`.
+
+## Development rules (owner-set)
+
+Follow `docs/dev-rules.md`: no AI attribution, hard rules enforced in hooks and CI,
+lessons turned into code first, plan review order, the side-bug ledger, the UI checklist and the
+security checklist.
+
+@docs/dev-rules.md
